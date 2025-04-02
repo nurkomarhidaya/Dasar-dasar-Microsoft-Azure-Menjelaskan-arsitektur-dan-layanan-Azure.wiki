@@ -40,4 +40,22 @@ Kotak pasir secara otomatis membersihkan sumber daya Anda setelah Anda selesai d
 Saat Anda bekerja dalam langganan Anda sendiri, ada baiknya di akhir proyek untuk mengidentifikasi apakah Anda masih memerlukan sumber daya yang Anda buat. Sumber daya yang Anda biarkan berjalan dapat menghabiskan uang Anda. Anda dapat menghapus sumber daya satu per satu atau menghapus grup sumber daya untuk menghapus seluruh kumpulan sumber daya.
 
 
+![image](https://github.com/user-attachments/assets/954c98c2-bf08-4321-8612-52bce5773257)
+
+#  Ringkasan
+
+Dalam modul ini, Anda belajar tentang struktur fisik dan manajemen Microsoft Azure. Anda diperkenalkan dengan hubungan antara pusat data, zona ketersediaan, dan wilayah. Anda menjelajahi bagaimana infrastruktur mendukung manfaat cloud, seperti ketersediaan dan keandalan yang tinggi. Anda juga belajar tentang infrastruktur manajemen Azure. Anda menjelajahi bagaimana sumber daya dan grup sumber daya terkait, dan bagaimana langganan dan grup manajemen dapat membantu mengelola sumber daya.
+
+# Tujuan pembelajaran
+Anda sekarang harus dapat:
+
+* Jelaskan wilayah Azure, pasangan wilayah, dan wilayah berdaulat.
+* Jelaskan zona ketersediaan.
+* Menjelaskan pusat data Azure.
+* Jelaskan sumber daya Azure dan Grup Sumber Daya.
+* Jelaskan langganan.
+* Jelaskan grup manajemen.
+* Jelaskan hierarki grup sumber daya, langganan, dan grup manajemen.
+
+
 
