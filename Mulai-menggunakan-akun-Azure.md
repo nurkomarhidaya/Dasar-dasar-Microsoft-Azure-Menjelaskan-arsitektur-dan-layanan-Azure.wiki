@@ -8,3 +8,33 @@ Jika Anda baru mengenal Azure, Anda dapat mendaftar akun gratis di situs web Azu
 
 Anda dapat membeli akses Azure langsung dari Microsoft dengan mendaftar di situs web Azure atau melalui perwakilan Microsoft. Anda juga dapat membeli akses Azure melalui mitra Microsoft. Mitra Penyedia Solusi Cloud menawarkan berbagai solusi cloud terkelola lengkap untuk Azure.
 
+# Apa itu akun gratis Azure?
+
+Akun gratis Azure meliputi:
+
+* Akses gratis ke produk Azure populer selama 12 bulan.
+* Kredit untuk digunakan selama 30 hari pertama.
+* Akses ke lebih dari 25 produk yang selalu gratis.
+
+[Akun gratis Azure](https://azure.microsoft.com/free) adalah cara terbaik bagi pengguna baru untuk memulai dan menjelajah. Untuk mendaftar, Anda memerlukan nomor telepon, kartu kredit, dan akun Microsoft atau GitHub. Informasi kartu kredit hanya digunakan untuk verifikasi identitas. Anda tidak akan dikenakan biaya untuk layanan apa pun hingga Anda meningkatkan ke langganan berbayar.
+
+# Apa itu akun pelajar gratis Azure?
+
+Penawaran akun pelajar gratis Azure meliputi:
+
+* Akses gratis ke layanan Azure tertentu selama 12 bulan.
+* Kredit untuk digunakan dalam 12 bulan pertama.
+* Akses gratis ke alat pengembang perangkat lunak tertentu.
+
+[Akun pelajar gratis Azure](https://azure.microsoft.com/free/students/) adalah penawaran untuk siswa yang memberikan kredit $100 dan alat pengembang gratis. Selain itu, Anda dapat mendaftar tanpa kartu kredit.
+
+# Apa itu kotak pasir Microsoft Learn?
+
+Banyak latihan Pelajari menggunakan teknologi yang disebut kotak pasir, yang membuat langganan sementara yang ditambahkan ke akun Azure Anda. Langganan sementara ini memungkinkan Anda membuat sumber daya Azure selama modul Learn. Learn secara otomatis membersihkan sumber daya sementara untuk Anda setelah Anda menyelesaikan modul.
+
+Saat Anda menyelesaikan modul Belajar, Anda dipersilakan untuk menggunakan langganan pribadi Anda untuk menyelesaikan latihan dalam modul. Namun, kotak pasir adalah metode yang lebih disukai untuk digunakan karena memungkinkan Anda membuat dan menguji sumber daya Azure tanpa biaya bagi Anda.
+
+
+
+
+
